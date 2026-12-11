@@ -8,6 +8,86 @@
     "url_label": "View my 2026 recap"
   },
   {
+    "date": "2026-11",
+    "text": "Published \"Protocols for Assessing Storage Stability and Solubility of Released N-Linked Glycans Prior to Mass Spectrometry Analysis\" in Current Protocols.",
+    "image": "",
+    "gif": "",
+    "url": "https://doi.org/10.1002/cpz1.70509",
+    "url_label": "Read the paper"
+  },
+  {
+    "date": "2026-11",
+    "text": "Released GlyVAS v2.0 (Glycan Validated Abundances from Spectra), open-source software that tests glycan abundances from LC-MS against fluorescence, archived on Zenodo.",
+    "image": "",
+    "gif": "",
+    "url": "https://doi.org/10.5281/zenodo.24582324",
+    "url_label": "View GlyVAS on Zenodo"
+  },
+  {
+    "date": "2026-10",
+    "text": "Featured by C&EN (Chemical & Engineering News, American Chemical Society) for being named the 2026 Women in Chemicals Woman of the Year.",
+    "image": "",
+    "gif": "",
+    "url": "https://cen.acs.org/acs-news/uga-chemistry-phd-candidate-named-women-year/104/web/2026/10",
+    "url_label": "Read the article on C&EN"
+  },
+  {
+    "date": "2026-10",
+    "text": "Elected by the trainee membership to the Trainee Council of the Society for Redox Biology and Medicine (SfRBM) for a two-year term, 2027 to 2028.",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
+  },
+  {
+    "date": "2026-10",
+    "text": "Celebrated by my alma mater, the University of Nigeria, Nsukka, for the 2026 Women in Chemicals Woman of the Year recognition.",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
+  },
+  {
+    "date": "2026-08",
+    "text": "Named one of 20 graduate students and postdocs selected as ACS Division of Biological Chemistry and Chemical Biology travel awardees to present at ACS Fall 2026, Chicago.",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
+  },
+  {
+    "date": "2026-06",
+    "text": "Presented \"Biosynthetic Logic of Apramycin Production: Mechanistic and Structural Characterization of AprL, a Pyridoxal 5′-Phosphate-Dependent Aminotransferase from Streptoalloteichus hindustanus\" at the 41st Annual Meeting of the International Society of Chemical Ecology (ISCE), Cornell University, Ithaca, NY, supported by the ISCE Student Travel Award.",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
+  },
+  {
+    "date": "2026-03",
+    "text": "Invited participant in the NSF-sponsored workshop \"Addressing Declining Pollinator Populations through New Mathematics\" at the American Institute of Mathematics, Pasadena, CA (March 30 to April 3, 2026).",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
+  },
+  {
+    "date": "2026-02",
+    "text": "Presented \"Systematic Cofactor Reconstitution of AprL Aminotransferase Enables Antibiotic Biosynthesis Studies\" at the SLAS 2026 International Conference, Boston, MA, supported by the SLAS Travel Award.",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
+  },
+  {
+    "date": "2026-01",
+    "text": "Received the Q1 2026 Empowerment Award from Females in Mass Spectrometry (FeMS).",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
+  },
+  {
     "date": "2026-10",
     "text": "C&EN feature on the 2026 Women in Chemicals Woman of the Year recognition shared on the C&EN Facebook page.",
     "image": "",
@@ -80,18 +160,18 @@
     "gif": ""
   },
   {
-  "date": "2026-08",
-  "text": "Completed Co-Op at Johnson & Johnson; Resumed Fall 2026 Semester at the University of Georgia, Athens.",
-  "image": "",
-  "gif": ""
-},
-{
-  "date": "2026-08",
-  "text": "Presented \"High-throughput screening to enable structural and functional studies of AprL in apramycin biosynthesis\" at ACS Fall 2026, Chicago.",
-  "image": "",
-  "gif": ""
-},
-{
+    "date": "2026-08",
+    "text": "Completed Co-Op at Johnson & Johnson; Resumed Fall 2026 Semester at the University of Georgia, Athens.",
+    "image": "",
+    "gif": ""
+  },
+  {
+    "date": "2026-08",
+    "text": "Presented \"High-throughput screening to enable structural and functional studies of AprL in apramycin biosynthesis\" at ACS Fall 2026, Chicago.",
+    "image": "",
+    "gif": ""
+  },
+  {
     "date": "2026-07",
     "text": "Appointed President of the Johnson & Johnson Spring House Intern & Co-Op Association, after serving as Vice President since April 2026.",
     "image": "",
@@ -109,18 +189,18 @@
     "image": "",
     "gif": ""
   },
-      {
+  {
     "date": "2026-02",
     "text": "Started Spring TDS Proteins API CEAS Automation Co-Op role at Johnson & Johnson, Spring House, PA.",
     "image": "",
     "gif": ""
   },
   {
-  "date": "2026-01",
-  "text": "Advanced to PhD candidacy at the University of Georgia, Athens",
-  "image": "",
-  "gif": ""
-},
+    "date": "2026-01",
+    "text": "Advanced to PhD candidacy at the University of Georgia, Athens",
+    "image": "",
+    "gif": ""
+  },
   {
     "date": "2026-06",
     "text": "Named one of three finalists for the 2026 Women in Chemicals Woman of the Year Award.",
