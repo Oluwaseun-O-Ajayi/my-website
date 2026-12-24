@@ -1,6 +1,46 @@
 [
   {
     "date": "2026-12",
+    "text": "Launched the African Omics Atlas, an open database of omics research from across Africa, which I founded and curate.",
+    "image": "",
+    "gif": "",
+    "url": "https://africanomicsatlas.org",
+    "url_label": "Visit the African Omics Atlas"
+  },
+  {
+    "date": "2026-12",
+    "text": "Released GlyVerity v0.1.0, open-source software for artifact-aware, false-discovery-rate-controlled glycan assignment in released-glycan LC-MS data.",
+    "image": "",
+    "gif": "",
+    "url": "https://doi.org/10.5281/zenodo.25120041",
+    "url_label": "View GlyVerity on Zenodo"
+  },
+  {
+    "date": "2026-12",
+    "text": "Selected by the University of Georgia Franklin College of Arts and Sciences for the Grimes Family Distinguished Graduate Fellowship in Natural Sciences (2026-2027).",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
+  },
+  {
+    "date": "2026-12",
+    "text": "Featured by NOBCChE in a LinkedIn spotlight on my Woman of the Year award, dissertation research and 2026 conference year.",
+    "image": "",
+    "gif": "",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534621420333654016/",
+    "url_label": "View the NOBCChE post"
+  },
+  {
+    "date": "2026-12",
+    "text": "Featured by Heristry (@thisisheristry) on Instagram for the 2026 Women in Chemicals Woman of the Year recognition.",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
+  },
+  {
+    "date": "2026-12",
     "text": "Built \"My 2026, Wrapped\", an interactive web app recapping my year, for the Handshake Year in Review challenge.",
     "image": "",
     "gif": "",
@@ -8,12 +48,12 @@
     "url_label": "View my 2026 recap"
   },
   {
-    "date": "2026-10",
-    "text": "Featured by the Doctoral Student Writing Collective (DSWC) on Instagram for being named the 2026 Women in Chemicals Woman of the Year.",
+    "date": "2026-11",
+    "text": "Featured by the American Chemical Society in its #ACS150 anniversary series, shared on LinkedIn, Instagram and Facebook.",
     "image": "",
     "gif": "",
-    "url": "https://www.instagram.com/p/DfIgLlQSEWL/",
-    "url_label": "View the DSWC post on Instagram"
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529560368654880768/",
+    "url_label": "View the ACS post"
   },
   {
     "date": "2026-11",
@@ -30,6 +70,30 @@
     "gif": "",
     "url": "https://doi.org/10.5281/zenodo.24582324",
     "url_label": "View GlyVAS on Zenodo"
+  },
+  {
+    "date": "2026-10",
+    "text": "Featured by the University of Georgia Franklin College of Arts and Sciences on LinkedIn for being named the 2026 Women in Chemicals Woman of the Year.",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
+  },
+  {
+    "date": "2026-10",
+    "text": "Featured by StudentsCare, where I serve on the Board, for being named the 2026 Women in Chemicals Woman of the Year.",
+    "image": "",
+    "gif": "",
+    "url": "https://www.linkedin.com/company/studentscare/posts/",
+    "url_label": "View StudentsCare on LinkedIn"
+  },
+  {
+    "date": "2026-10",
+    "text": "Featured by the Doctoral Student Writing Collective (DSWC) on Instagram for being named the 2026 Women in Chemicals Woman of the Year.",
+    "image": "",
+    "gif": "",
+    "url": "https://www.instagram.com/p/DfIgLlQSEWL/",
+    "url_label": "View the DSWC post on Instagram"
   },
   {
     "date": "2026-10",
@@ -56,46 +120,6 @@
     "url_label": ""
   },
   {
-    "date": "2026-08",
-    "text": "Named one of 20 graduate students and postdocs selected as ACS Division of Biological Chemistry and Chemical Biology travel awardees to present at ACS Fall 2026, Chicago.",
-    "image": "",
-    "gif": "",
-    "url": "",
-    "url_label": ""
-  },
-  {
-    "date": "2026-06",
-    "text": "Presented \"Biosynthetic Logic of Apramycin Production: Mechanistic and Structural Characterization of AprL, a Pyridoxal 5′-Phosphate-Dependent Aminotransferase from Streptoalloteichus hindustanus\" at the 41st Annual Meeting of the International Society of Chemical Ecology (ISCE), Cornell University, Ithaca, NY, supported by the ISCE Student Travel Award.",
-    "image": "",
-    "gif": "",
-    "url": "",
-    "url_label": ""
-  },
-  {
-    "date": "2026-03",
-    "text": "Invited participant in the NSF-sponsored workshop \"Addressing Declining Pollinator Populations through New Mathematics\" at the American Institute of Mathematics, Pasadena, CA (March 30 to April 3, 2026).",
-    "image": "",
-    "gif": "",
-    "url": "",
-    "url_label": ""
-  },
-  {
-    "date": "2026-02",
-    "text": "Presented \"Systematic Cofactor Reconstitution of AprL Aminotransferase Enables Antibiotic Biosynthesis Studies\" at the SLAS 2026 International Conference, Boston, MA, supported by the SLAS Travel Award.",
-    "image": "",
-    "gif": "",
-    "url": "",
-    "url_label": ""
-  },
-  {
-    "date": "2026-01",
-    "text": "Received the Q1 2026 Empowerment Award from Females in Mass Spectrometry (FeMS).",
-    "image": "",
-    "gif": "",
-    "url": "",
-    "url_label": ""
-  },
-  {
     "date": "2026-10",
     "text": "C&EN feature on the 2026 Women in Chemicals Woman of the Year recognition shared on the C&EN Facebook page.",
     "image": "",
@@ -110,6 +134,14 @@
     "gif": "",
     "url": "https://lnkd.in/gsGPhGuj",
     "url_label": "View on LinkedIn"
+  },
+  {
+    "date": "2026-09",
+    "text": "Featured by the University of Georgia Department of Chemistry for being named the 2026 Women in Chemicals Woman of the Year.",
+    "image": "",
+    "gif": "",
+    "url": "https://chem.franklin.uga.edu/news/stories/2026/chemistry-phd-student-named-women-chemicals-woman-year",
+    "url_label": "Read the department story"
   },
   {
     "date": "2026-09",
@@ -169,6 +201,14 @@
   },
   {
     "date": "2026-08",
+    "text": "Named one of 20 graduate students and postdocs selected as ACS Division of Biological Chemistry and Chemical Biology travel awardees to present at ACS Fall 2026, Chicago.",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
+  },
+  {
+    "date": "2026-08",
     "text": "Completed Co-Op at Johnson & Johnson; Resumed Fall 2026 Semester at the University of Georgia, Athens.",
     "image": "",
     "gif": ""
@@ -186,10 +226,32 @@
     "gif": ""
   },
   {
+    "date": "2026-06",
+    "text": "Presented \"Biosynthetic Logic of Apramycin Production: Mechanistic and Structural Characterization of AprL, a Pyridoxal 5′-Phosphate-Dependent Aminotransferase from Streptoalloteichus hindustanus\" at the 41st Annual Meeting of the International Society of Chemical Ecology (ISCE), Cornell University, Ithaca, NY, supported by the ISCE Student Travel Award.",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
+  },
+  {
+    "date": "2026-06",
+    "text": "Named one of three finalists for the 2026 Women in Chemicals Woman of the Year Award.",
+    "image": "",
+    "gif": ""
+  },
+  {
     "date": "2026-05",
     "text": "Presented \"Optimizing PGC LC Ion Mobility Mass Spectrometry for Structural Characterization of Cancer-Related N-Linked Glycans\" as a poster and poster highlight talk at Cancer Glyco X-2026, Van Andel Institute.",
     "image": "",
     "gif": ""
+  },
+  {
+    "date": "2026-03",
+    "text": "Invited participant in the NSF-sponsored workshop \"Addressing Declining Pollinator Populations through New Mathematics\" at the American Institute of Mathematics, Pasadena, CA (March 30 to April 3, 2026).",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
   },
   {
     "date": "2026-03",
@@ -199,19 +261,29 @@
   },
   {
     "date": "2026-02",
+    "text": "Presented \"Systematic Cofactor Reconstitution of AprL Aminotransferase Enables Antibiotic Biosynthesis Studies\" at the SLAS 2026 International Conference, Boston, MA, supported by the SLAS Travel Award.",
+    "image": "",
+    "gif": "",
+    "url": "",
+    "url_label": ""
+  },
+  {
+    "date": "2026-02",
     "text": "Started Spring TDS Proteins API CEAS Automation Co-Op role at Johnson & Johnson, Spring House, PA.",
     "image": "",
     "gif": ""
   },
   {
     "date": "2026-01",
-    "text": "Advanced to PhD candidacy at the University of Georgia, Athens",
+    "text": "Received the Q1 2026 Empowerment Award from Females in Mass Spectrometry (FeMS).",
     "image": "",
-    "gif": ""
+    "gif": "",
+    "url": "",
+    "url_label": ""
   },
   {
-    "date": "2026-06",
-    "text": "Named one of three finalists for the 2026 Women in Chemicals Woman of the Year Award.",
+    "date": "2026-01",
+    "text": "Advanced to PhD candidacy at the University of Georgia, Athens",
     "image": "",
     "gif": ""
   },
