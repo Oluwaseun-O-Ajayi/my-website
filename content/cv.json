@@ -24,7 +24,7 @@
         ]
       },
       {
-        "title": "B.Sc., Chemistry",
+        "title": "B.Sc. (Education/Chemistry), Second Class Honours (Upper Division)",
         "organization": "University of Nigeria, Nsukka",
         "dates": "Dec 2018",
         "logo": "assets/images/institution-placeholder.svg",
@@ -258,12 +258,22 @@
       },
       {
         "title": "Reviewer",
-        "organization": "Web of Science-verified peer review across journals including World Journal of Gastroenterology, Journal of Cheminformatics, SLAS Discovery, Discover Chemistry, Environment International, Molecular Physics (Taylor & Francis), Water Practice and Technology, and JMIR Publications",
+        "organization": "Web of Science-verified peer review across journals including the International Journal of Research and Innovation in Applied Science, International Journal of Research and Scientific Innovation, Water Practice and Technology, World Journal of Gastroenterology, and JMIR Publications",
         "dates": "Jul 2023 - Present",
         "logo": "assets/images/institution-placeholder.svg",
         "logo_alt": "Peer review logo placeholder",
         "bullets": [
-          "More than 190 Web of Science-verified review records"
+          "200 Web of Science-verified reviews of 194 manuscripts (December 2026)"
+        ]
+      },
+      {
+        "title": "Abstract Screener",
+        "organization": "American Association of Pharmaceutical Scientists - PharmSci 360",
+        "dates": "Oct 2025 - Sep 2026",
+        "logo": "assets/images/institution-placeholder.svg",
+        "logo_alt": "American Association of Pharmaceutical Scientists - PharmSci 360 logo placeholder",
+        "bullets": [
+          "Screened submitted abstracts for the PharmSci 360 Abstract Screening Committee; Certificate of Appreciation signed by the 2026 AAPS President"
         ]
       }
     ]
@@ -278,7 +288,7 @@
         "logo": "assets/images/institution-placeholder.svg",
         "logo_alt": "Women in Chemicals logo placeholder",
         "bullets": [
-          "Nominated by colleagues, selected as one of three finalists, and named the 2026 recipient; featured on the cover of Women in Chemicals Magazine, Issue 7, and covered by C&EN (Oct 2026)"
+          "Nominated through the Women in Chemicals community nomination process, selected as one of three finalists, and named the 2026 recipient by public vote; featured on the cover of Women in Chemicals Magazine, Issue 7, and covered by C&EN (Oct 2026)"
         ]
       },
       {
@@ -324,7 +334,7 @@
         "logo_alt": "ACS logo placeholder"
       },
       {
-        "title": "Travel Award & Registration Waiver ($700), Cancer Glyco-X 2026",
+        "title": "Travel Award & Registration Waiver ($500), Cancer Glyco-X 2026",
         "organization": "Van Andel Institute",
         "dates": "2026",
         "logo": "assets/images/institution-placeholder.svg",
@@ -352,14 +362,14 @@
     "title": "Professional Memberships",
     "entries": [
       {
-        "title": "Full Member",
+        "title": "Full Member (Elected)",
         "organization": "Sigma Xi, The Scientific Research Honor Society",
         "dates": "Aug 2025 - Present",
         "logo": "assets/images/institution-placeholder.svg",
         "logo_alt": "Sigma Xi logo placeholder"
       },
       {
-        "title": "Elected Member",
+        "title": "Elected Student Member",
         "organization": "National Institute of Professional Engineers and Scientists (NIPES)",
         "dates": "Nov 2025 - Present",
         "logo": "assets/images/institution-placeholder.svg",

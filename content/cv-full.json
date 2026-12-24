@@ -24,7 +24,7 @@
         ]
       },
       {
-        "title": "B.Sc., Chemistry",
+        "title": "B.Sc. (Education/Chemistry), Second Class Honours (Upper Division)",
         "organization": "University of Nigeria, Nsukka",
         "dates": "Dec 2018",
         "logo": "assets/images/institution-placeholder.svg",
@@ -281,7 +281,7 @@
         "logo": "assets/images/institution-placeholder.svg",
         "logo_alt": "1,000 Dreams Fund logo placeholder",
         "bullets": [
-          "Evaluate scholarship applications for $1M+ in funding; contribute to fundraising strategy"
+          "Reviewed and scored scholarship applications (April to May 2026); contribute to fundraising strategy"
         ]
       },
       {
@@ -409,11 +409,11 @@
       {
         "title": "Abstract Screener",
         "organization": "American Association of Pharmaceutical Scientists - PharmSci 360",
-        "dates": "Apr 2026 - Present",
+        "dates": "Oct 2025 - Sep 2026",
         "logo": "assets/images/institution-placeholder.svg",
         "logo_alt": "American Association of Pharmaceutical Scientists - PharmSci 360 logo placeholder",
         "bullets": [
-          "Reviewed and scored scientific poster abstracts for a major international pharmaceutical sciences conference"
+          "Screened submitted abstracts for the PharmSci 360 Abstract Screening Committee; Certificate of Appreciation signed by the 2026 AAPS President"
         ]
       },
       {
@@ -462,7 +462,7 @@
         "logo": "assets/images/institution-placeholder.svg",
         "logo_alt": "Web of Science (Clarivate) logo placeholder",
         "bullets": [
-          "More than 190 verified review records"
+          "200 Web of Science-verified reviews of 194 manuscripts (December 2026)"
         ]
       },
       {
@@ -471,34 +471,6 @@
         "dates": "Nov 2026 - Present",
         "logo": "assets/images/institution-placeholder.svg",
         "logo_alt": "World Journal of Gastroenterology (Baishideng Publishing Group) logo placeholder"
-      },
-      {
-        "title": "Reviewer",
-        "organization": "Journal of Cheminformatics (Springer Nature)",
-        "dates": "Oct 2026 - Present",
-        "logo": "assets/images/institution-placeholder.svg",
-        "logo_alt": "Journal of Cheminformatics (Springer Nature) logo placeholder"
-      },
-      {
-        "title": "Reviewer",
-        "organization": "SLAS Discovery (Elsevier)",
-        "dates": "Oct 2026 - Present",
-        "logo": "assets/images/institution-placeholder.svg",
-        "logo_alt": "SLAS Discovery (Elsevier) logo placeholder"
-      },
-      {
-        "title": "Reviewer",
-        "organization": "Discover Chemistry (Springer Nature)",
-        "dates": "Oct 2026 - Present",
-        "logo": "assets/images/institution-placeholder.svg",
-        "logo_alt": "Discover Chemistry (Springer Nature) logo placeholder"
-      },
-      {
-        "title": "Reviewer",
-        "organization": "Environment International (Elsevier)",
-        "dates": "Oct 2026 - Present",
-        "logo": "assets/images/institution-placeholder.svg",
-        "logo_alt": "Environment International (Elsevier) logo placeholder"
       },
       {
         "title": "Reviewer",
@@ -541,20 +513,6 @@
         "dates": "Oct 2025 - Present",
         "logo": "assets/images/institution-placeholder.svg",
         "logo_alt": "JMIR Publications logo placeholder"
-      },
-      {
-        "title": "Reviewer",
-        "organization": "Taylor & Francis - Physical Sciences",
-        "dates": "May 2026 - Present",
-        "logo": "assets/images/institution-placeholder.svg",
-        "logo_alt": "Taylor & Francis - Physical Sciences logo placeholder"
-      },
-      {
-        "title": "Reviewer",
-        "organization": "Taylor & Francis - Molecular Physics",
-        "dates": "May 2026 - Present",
-        "logo": "assets/images/institution-placeholder.svg",
-        "logo_alt": "Taylor & Francis - Molecular Physics logo placeholder"
       }
     ]
   },
@@ -568,7 +526,7 @@
         "logo": "assets/images/institution-placeholder.svg",
         "logo_alt": "Women in Chemicals logo placeholder",
         "bullets": [
-          "Nominated by colleagues, selected as one of three finalists, and named the 2026 recipient; featured on the cover of Women in Chemicals Magazine, Issue 7, and covered by C&EN (Oct 2026)"
+          "Nominated through the Women in Chemicals community nomination process, selected as one of three finalists, and named the 2026 recipient by public vote; featured on the cover of Women in Chemicals Magazine, Issue 7, and covered by C&EN (Oct 2026)"
         ]
       },
       {
@@ -709,17 +667,17 @@
         ]
       },
       {
-        "title": "Travel Subsidy Award ($500), ACS BIOT",
+        "title": "Travel Subsidy ($500), ACS BIOT",
         "organization": "ACS Division of Biochemical Technology",
         "dates": "2026",
         "logo": "assets/images/institution-placeholder.svg",
         "logo_alt": "ACS Division of Biochemical Technology logo placeholder",
         "bullets": [
-          "Supported attendance at the ACS Spring 2026 Meeting; recognized submitted research in biochemical technology"
+          "Supported attendance at the ACS Spring 2026 Meeting"
         ]
       },
       {
-        "title": "Travel Award ($700) & Registration Waiver, Cancer Glyco-X 2026",
+        "title": "Travel Award ($500) & Registration Waiver, Cancer Glyco-X 2026",
         "organization": "Van Andel Institute",
         "dates": "May 2026",
         "logo": "assets/images/institution-placeholder.svg",
@@ -936,14 +894,14 @@
     "title": "Professional Memberships - Elected Honor Societies",
     "entries": [
       {
-        "title": "Full Member",
+        "title": "Full Member (Elected)",
         "organization": "Sigma Xi, The Scientific Research Honor Society",
         "dates": "Aug 2025 - Present",
         "logo": "assets/images/institution-placeholder.svg",
         "logo_alt": "Sigma Xi, The Scientific Research Honor Society logo placeholder"
       },
       {
-        "title": "Elected Member",
+        "title": "Elected Student Member",
         "organization": "National Institute of Professional Engineers and Scientists (NIPES)",
         "dates": "Nov 2025 - Present",
         "logo": "assets/images/institution-placeholder.svg",
